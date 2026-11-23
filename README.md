@@ -48,38 +48,38 @@
 <!--START_LASTFM_RECENT-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Recent Tracks**
 
-> ∙ **[What You Want](https://www.last.fm/music/my+bloody+valentine/_/What+You+Want)** - my bloody valentine<br/>
-> ∙ **[A Letter](https://www.last.fm/music/Mineral/_/A+Letter)** - Mineral<br/>
-> ∙ **[Waking To Winter](https://www.last.fm/music/Mineral/_/Waking+To+Winter)** - Mineral<br/>
-> ∙ **[For Ivadell](https://www.last.fm/music/Mineral/_/For+Ivadell)** - Mineral<br/>
-> ∙ **[Palisade](https://www.last.fm/music/Mineral/_/Palisade)** - Mineral<br/>
-> ∙ **[Love Letter Typewriter](https://www.last.fm/music/Mineral/_/Love+Letter+Typewriter)** - Mineral<br/>
-> ∙ **[twins](https://www.last.fm/music/Astrobrite/_/twins)** - Astrobrite<br/>
-> ∙ **[Sometimes](https://www.last.fm/music/my+bloody+valentine/_/Sometimes)** - my bloody valentine<br/>
+> ∙ **[King of Donair](https://www.last.fm/music/Danxia/_/King+of+Donair)** - Danxia<br/>
+> ∙ **[Unfinished](https://www.last.fm/music/Mineral/_/Unfinished)** - Mineral<br/>
+> ∙ **[Mud](https://www.last.fm/music/Slow+Pulp/_/Mud)** - Slow Pulp<br/>
+> ∙ **[80-37](https://www.last.fm/music/Mineral/_/80-37)** - Mineral<br/>
+> ∙ **[singe](https://www.last.fm/music/Should/_/singe)** - Should<br/>
+> ∙ **[Gentle Moon](https://www.last.fm/music/Sun+Kil+Moon/_/Gentle+Moon)** - Sun Kil Moon<br/>
+> ∙ **[Breathe Salt](https://www.last.fm/music/Should/_/Breathe+Salt)** - Should<br/>
+> ∙ **[Sky Hutch](https://www.last.fm/music/Difference+Engine/_/Sky+Hutch)** - Difference Engine<br/>
 <!--END_LASTFM_RECENT-->
 
 <!--START_LASTFM_ALBUMS-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Albums - Past Week**
 
-> `10 ▶️` ∙ **[Animal Drowning](https://www.last.fm/music/Knifeplay/Animal+Drowning)** - [Knifeplay](https://www.last.fm/music/Knifeplay)<br/>
 > `10 ▶️` ∙ **[The Power of Failing](https://www.last.fm/music/Mineral/The+Power+of+Failing)** - [Mineral](https://www.last.fm/music/Mineral)<br/>
-> `6 ▶️` ∙ **[Endserenading](https://www.last.fm/music/Mineral/Endserenading)** - [Mineral](https://www.last.fm/music/Mineral)<br/>
-> `6 ▶️` ∙ **[July, December](https://www.last.fm/music/racecourse/July,+December)** - [racecourse](https://www.last.fm/music/racecourse)<br/>
-> `5 ▶️` ∙ **[Forward](https://www.last.fm/music/First+Day+Back/Forward)** - [First Day Back](https://www.last.fm/music/First+Day+Back)<br/>
-> `5 ▶️` ∙ **[HELLPHONE 3D](https://www.last.fm/music/Warmachine/HELLPHONE+3D)** - [Warmachine](https://www.last.fm/music/Warmachine)<br/>
+> `9 ▶️` ∙ **[July, December](https://www.last.fm/music/racecourse/July,+December)** - [racecourse](https://www.last.fm/music/racecourse)<br/>
 > `4 ▶️` ∙ **[Stratosphere](https://www.last.fm/music/Duster/Stratosphere)** - [Duster](https://www.last.fm/music/Duster)<br/>
-> `3 ▶️` ∙ **[Loveless](https://www.last.fm/music/my+bloody+valentine/Loveless)** - [my bloody valentine](https://www.last.fm/music/my+bloody+valentine)<br/>
+> `4 ▶️` ∙ **[Forward](https://www.last.fm/music/First+Day+Back/Forward)** - [First Day Back](https://www.last.fm/music/First+Day+Back)<br/>
+> `4 ▶️` ∙ **[Endserenading](https://www.last.fm/music/Mineral/Endserenading)** - [Mineral](https://www.last.fm/music/Mineral)<br/>
+> `3 ▶️` ∙ **[Daylight Storms](https://www.last.fm/music/Air+Formation/Daylight+Storms)** - [Air Formation](https://www.last.fm/music/Air+Formation)<br/>
+> `3 ▶️` ∙ **[Breadmaker](https://www.last.fm/music/Difference+Engine/Breadmaker)** - [Difference Engine](https://www.last.fm/music/Difference+Engine)<br/>
+> `3 ▶️` ∙ **[Daniel Loves Mandy Forever](https://www.last.fm/music/Growing+Pains/Daniel+Loves+Mandy+Forever)** - [Growing Pains](https://www.last.fm/music/Growing+Pains)<br/>
 <!--END_LASTFM_ALBUMS-->
 
 <!--START_LASTFM_ARTISTS-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Artists - Past Week**
 
-> `16 ▶️` ∙ **[Knifeplay](https://www.last.fm/music/Knifeplay)**<br/>
-> `16 ▶️` ∙ **[Mineral](https://www.last.fm/music/Mineral)**<br/>
-> `7 ▶️` ∙ **[my bloody valentine](https://www.last.fm/music/my+bloody+valentine)**<br/>
-> `6 ▶️` ∙ **[racecourse](https://www.last.fm/music/racecourse)**<br/>
-> `6 ▶️` ∙ **[Should](https://www.last.fm/music/Should)**<br/>
-> `5 ▶️` ∙ **[Duster](https://www.last.fm/music/Duster)**<br/>
-> `5 ▶️` ∙ **[Eagles](https://www.last.fm/music/Eagles)**<br/>
-> `5 ▶️` ∙ **[First Day Back](https://www.last.fm/music/First+Day+Back)**<br/>
+> `14 ▶️` ∙ **[Mineral](https://www.last.fm/music/Mineral)**<br/>
+> `9 ▶️` ∙ **[racecourse](https://www.last.fm/music/racecourse)**<br/>
+> `8 ▶️` ∙ **[Should](https://www.last.fm/music/Should)**<br/>
+> `7 ▶️` ∙ **[Knifeplay](https://www.last.fm/music/Knifeplay)**<br/>
+> `6 ▶️` ∙ **[my bloody valentine](https://www.last.fm/music/my+bloody+valentine)**<br/>
+> `5 ▶️` ∙ **[Difference Engine](https://www.last.fm/music/Difference+Engine)**<br/>
+> `4 ▶️` ∙ **[Duster](https://www.last.fm/music/Duster)**<br/>
+> `4 ▶️` ∙ **[First Day Back](https://www.last.fm/music/First+Day+Back)**<br/>
 <!--END_LASTFM_ARTISTS-->
