@@ -48,38 +48,38 @@
 <!--START_LASTFM_RECENT-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Recent Tracks**
 
-> ∙ **[King of Donair](https://www.last.fm/music/Danxia/_/King+of+Donair)** - Danxia<br/>
-> ∙ **[Unfinished](https://www.last.fm/music/Mineral/_/Unfinished)** - Mineral<br/>
-> ∙ **[Mud](https://www.last.fm/music/Slow+Pulp/_/Mud)** - Slow Pulp<br/>
-> ∙ **[80-37](https://www.last.fm/music/Mineral/_/80-37)** - Mineral<br/>
-> ∙ **[singe](https://www.last.fm/music/Should/_/singe)** - Should<br/>
-> ∙ **[Gentle Moon](https://www.last.fm/music/Sun+Kil+Moon/_/Gentle+Moon)** - Sun Kil Moon<br/>
-> ∙ **[Breathe Salt](https://www.last.fm/music/Should/_/Breathe+Salt)** - Should<br/>
-> ∙ **[Sky Hutch](https://www.last.fm/music/Difference+Engine/_/Sky+Hutch)** - Difference Engine<br/>
+> ∙ **[OMG (feat. will.i.am)](https://www.last.fm/music/Usher/_/OMG+(feat.+will.i.am))** - Usher<br/>
+> ∙ **[Blush](https://www.last.fm/music/Title+Fight/_/Blush)** - Title Fight<br/>
+> ∙ **[Moving Out](https://www.last.fm/music/First+Day+Back/_/Moving+Out)** - First Day Back<br/>
+> ∙ **[Five, Eight and Ten](https://www.last.fm/music/Mineral/_/Five,+Eight+and+Ten)** - Mineral<br/>
+> ∙ **[Slower](https://www.last.fm/music/Mineral/_/Slower)** - Mineral<br/>
+> ∙ **[Sure, Ok](https://www.last.fm/music/First+Day+Back/_/Sure,+Ok)** - First Day Back<br/>
+> ∙ **[Wonder](https://www.last.fm/music/Bedroom+Eyes/_/Wonder)** - Bedroom Eyes<br/>
+> ∙ **[Reckoner](https://www.last.fm/music/Radiohead/_/Reckoner)** - Radiohead<br/>
 <!--END_LASTFM_RECENT-->
 
 <!--START_LASTFM_ALBUMS-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Albums - Past Week**
 
-> `10 ▶️` ∙ **[The Power of Failing](https://www.last.fm/music/Mineral/The+Power+of+Failing)** - [Mineral](https://www.last.fm/music/Mineral)<br/>
-> `9 ▶️` ∙ **[July, December](https://www.last.fm/music/racecourse/July,+December)** - [racecourse](https://www.last.fm/music/racecourse)<br/>
-> `4 ▶️` ∙ **[Stratosphere](https://www.last.fm/music/Duster/Stratosphere)** - [Duster](https://www.last.fm/music/Duster)<br/>
-> `4 ▶️` ∙ **[Forward](https://www.last.fm/music/First+Day+Back/Forward)** - [First Day Back](https://www.last.fm/music/First+Day+Back)<br/>
-> `4 ▶️` ∙ **[Endserenading](https://www.last.fm/music/Mineral/Endserenading)** - [Mineral](https://www.last.fm/music/Mineral)<br/>
-> `3 ▶️` ∙ **[Daylight Storms](https://www.last.fm/music/Air+Formation/Daylight+Storms)** - [Air Formation](https://www.last.fm/music/Air+Formation)<br/>
+> `4 ▶️` ∙ **[Nerves](https://www.last.fm/music/Bedroom+Eyes/Nerves)** - [Bedroom Eyes](https://www.last.fm/music/Bedroom+Eyes)<br/>
+> `4 ▶️` ∙ **[July, December](https://www.last.fm/music/racecourse/July,+December)** - [racecourse](https://www.last.fm/music/racecourse)<br/>
 > `3 ▶️` ∙ **[Breadmaker](https://www.last.fm/music/Difference+Engine/Breadmaker)** - [Difference Engine](https://www.last.fm/music/Difference+Engine)<br/>
-> `3 ▶️` ∙ **[Daniel Loves Mandy Forever](https://www.last.fm/music/Growing+Pains/Daniel+Loves+Mandy+Forever)** - [Growing Pains](https://www.last.fm/music/Growing+Pains)<br/>
+> `3 ▶️` ∙ **[Forward](https://www.last.fm/music/First+Day+Back/Forward)** - [First Day Back](https://www.last.fm/music/First+Day+Back)<br/>
+> `3 ▶️` ∙ **[The Power of Failing](https://www.last.fm/music/Mineral/The+Power+of+Failing)** - [Mineral](https://www.last.fm/music/Mineral)<br/>
+> `3 ▶️` ∙ **[Feed Like Fishes](https://www.last.fm/music/Should/Feed+Like+Fishes)** - [Should](https://www.last.fm/music/Should)<br/>
+> `2 ▶️` ∙ **[Ends In Light](https://www.last.fm/music/Air+Formation/Ends+In+Light)** - [Air Formation](https://www.last.fm/music/Air+Formation)<br/>
+> `2 ▶️` ∙ **[Pearlty (2024 Remaster)](https://www.last.fm/music/Knifeplay/Pearlty+(2024+Remaster))** - [Knifeplay](https://www.last.fm/music/Knifeplay)<br/>
 <!--END_LASTFM_ALBUMS-->
 
 <!--START_LASTFM_ARTISTS-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Artists - Past Week**
 
-> `14 ▶️` ∙ **[Mineral](https://www.last.fm/music/Mineral)**<br/>
-> `9 ▶️` ∙ **[racecourse](https://www.last.fm/music/racecourse)**<br/>
-> `8 ▶️` ∙ **[Should](https://www.last.fm/music/Should)**<br/>
-> `7 ▶️` ∙ **[Knifeplay](https://www.last.fm/music/Knifeplay)**<br/>
-> `6 ▶️` ∙ **[my bloody valentine](https://www.last.fm/music/my+bloody+valentine)**<br/>
-> `5 ▶️` ∙ **[Difference Engine](https://www.last.fm/music/Difference+Engine)**<br/>
-> `4 ▶️` ∙ **[Duster](https://www.last.fm/music/Duster)**<br/>
-> `4 ▶️` ∙ **[First Day Back](https://www.last.fm/music/First+Day+Back)**<br/>
+> `5 ▶️` ∙ **[Knifeplay](https://www.last.fm/music/Knifeplay)**<br/>
+> `4 ▶️` ∙ **[Bedroom Eyes](https://www.last.fm/music/Bedroom+Eyes)**<br/>
+> `4 ▶️` ∙ **[Mineral](https://www.last.fm/music/Mineral)**<br/>
+> `4 ▶️` ∙ **[racecourse](https://www.last.fm/music/racecourse)**<br/>
+> `4 ▶️` ∙ **[They Are Gutting a Body of Water](https://www.last.fm/music/They+Are+Gutting+a+Body+of+Water)**<br/>
+> `3 ▶️` ∙ **[Air Formation](https://www.last.fm/music/Air+Formation)**<br/>
+> `3 ▶️` ∙ **[Difference Engine](https://www.last.fm/music/Difference+Engine)**<br/>
+> `3 ▶️` ∙ **[First Day Back](https://www.last.fm/music/First+Day+Back)**<br/>
 <!--END_LASTFM_ARTISTS-->
